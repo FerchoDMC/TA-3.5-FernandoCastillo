@@ -62,4 +62,4 @@ kubectl apply -f service.yaml
 ```powershell
 kubectl get all -n ta35-demo
 ```
-![Verificación de todos los recursos](evidencias/getall.png)
+![Verificación de todos los recursos](evidencias/getAll2.png)
