@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: ta35-demo
+  annotations:
+    description: "Configuraciones públicas para la aplicación demo"
+data:
+  APP_ENV: "production"
+  APP_NAME: "DemoK8sApp"
